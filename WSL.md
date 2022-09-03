@@ -1,4 +1,4 @@
-# Get a full list of the distribution names
+# Get List
 - `wsl -l -v ` <p>
 example:
 ```
