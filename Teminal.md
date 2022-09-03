@@ -4,6 +4,7 @@
 ### PowerShell
 - https://apps.microsoft.com/store/detail/powershell/9MZ1SNWT0N5D
 
-### Oh My Posh
+### oh-my-posh
+- https://apps.microsoft.com/store/detail/ohmyposh/XP8K0HKJFRXGCK
 - Themes: https://ohmyposh.dev
 - GitHub: https://github.com/microsoft/terminal
